@@ -1,0 +1,49 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/epg/guides/ar.xml.gz"
+
+#########################################
+# ⚽ PRO PLUS – قنوات رياضية قانونية
+#########################################
+
+#EXTINF:-1 tvg-id="saudi_sport_1" tvg-logo="https://i.imgur.com/1S6D1Iv.png" group-title="Saudi League",Saudi Sports 1 HD
+https://edge-1193-ch-gv.fsa.sa/live/sports1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="saudi_sport_2" tvg-logo="https://i.imgur.com/1S6D1Iv.png" group-title="Saudi League",Saudi Sports 2 HD
+https://edge-1193-ch-gv.fsa.sa/live/sports2/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="alkass_1" tvg-logo="https://i.imgur.com/zf14PlX.png" group-title="Qatar Sports",Al Kass 1 HD
+https://alkasmsl-lh.akamaihd.net/i/alkas1_1@328111/master.m3u8
+
+#EXTINF:-1 tvg-id="arryadia" tvg-logo="https://i.imgur.com/VaYc3vw.png" group-title="Botola Pro – Morocco",Arryadia HD
+https://cdnamd-hls-push-mdb2.cdn.mdstrm.com/amd-live/Esp_Elriadia/smil:Esp_Elriadia.smil/playlist.m3u8
+
+#########################################
+# 🌍 PRO PLUS – قنوات رياضة عالمية مجانية
+#########################################
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/2ktmN8L.png" group-title="Extreme Sports",Red Bull TV 4K
+https://rbmn-live.akamaized.net/hls/live/2006488/Live_1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ezkkjVv.png" group-title="Adventure Sports",Adventure Sports 4K
+https://d2e1asnsl7br7b.cloudfront.net/AdvSports/master.m3u8
+
+#########################################
+# 📺 YouTube Official Sports (HLS IPTV)
+#########################################
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0lQJp86.png" group-title="YouTube Sports",FIFA Official Channel
+https://ythls.army/fifa.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZMQT8db.png" group-title="YouTube Sports",Olympics Channel
+https://ythls.army/olympics.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8TS6Qk5.png" group-title="YouTube Sports",Red Bull Bike
+https://ythls.army/redbullbike.m3u8
+
+#########################################
+# 📰 PRO PLUS – EPG
+#########################################
+# يتم جلب المعلومات تلقائياً:
+# – المباريات
+# – توقيت البث
+# – التحليلات
+# – اسم البطولة
